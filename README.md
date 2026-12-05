@@ -23,6 +23,10 @@ module took those coordinates and answered one question: **what order, and what 
 This was not a paper exercise. It ran on the robot in the competition, and after the run we checked
 the balls on the field: the order it had chosen was the shortest one.
 
+## When I wrote it
+
+I wrote this in my first year, before I had studied algorithms, optimization or computational geometry. I did not know those names then. Everything in it came from school geometry and calculus. I worked out the distances and the offsets by hand and turned them into code.
+
 ## What it does
 
 Input: the robot's current position, and up to five ball positions.
