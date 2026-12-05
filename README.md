@@ -17,6 +17,7 @@ real ceiling, not an arbitrary number.
 
 I did not do the detection. A teammate's node found the balls and published their coordinates. My
 module took those coordinates and answered one question: **what order, and what path.**
+A third teammate drove the robot along it.
 
 ## It ran
 
